@@ -8,7 +8,7 @@ PlayStation -1 is a keyboard-first command-line collection of six short games fo
 
 ### Code contributed
 
-- [My contributions on the tP Code Dashboard](https://nus-cs2113-ay2627-s1.github.io/tp-dashboard/?breakdown=true&checkedFileTypes=docs~functional-code~test-code~other&groupSelect=groupByRepos&mergegroup=&search=LimZiJing&sort=groupTitle&sortWithin=title&timeframe=commit).
+- [My contributions on the tP Code Dashboard](https://nus-cs2113-ay2627-s1.github.io/tp-dashboard/?breakdown=true&checkedFileTypes=docs~functional-code~test-code~other&groupSelect=groupByRepos&mergegroup=&search=lzjj05&sort=groupTitle&sortWithin=title&timeframe=commit).
 
 ### Enhancements implemented
 
